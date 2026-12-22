@@ -40,3 +40,9 @@ Use Stealthified directly inside **Claude Desktop**, **Cursor**, **Windsurf**, a
 ## License
 
 MIT
+
+## Try & Inspect on Glama
+
+[![BernathYoni/stealthified-mcp MCP server](https://glama.ai/mcp/servers/BernathYoni/stealthified-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BernathYoni/stealthified-mcp)
+
+Visit our [Glama MCP Server listing](https://glama.ai/mcp/servers/BernathYoni/stealthified-mcp) to browse `stealthified_humanize` and `stealthified_detect`, check quality scores, or test online with [MCP Inspector](https://glama.ai/mcp/inspector).
