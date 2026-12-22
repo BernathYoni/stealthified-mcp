@@ -1,0 +1,28 @@
+{
+  "name": "stealthified-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for Stealthified (https://stealthified.com) — AI Humanizer & Real Built-In GPTZero AI Detection tools for Claude Desktop, Cursor, and MCP clients.",
+  "type": "module",
+  "bin": {
+    "stealthified-mcp": "./server.mjs"
+  },
+  "main": "./server.mjs",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "stealthified",
+    "ai-humanizer",
+    "gptzero",
+    "ai-detector"
+  ],
+  "homepage": "https://stealthified.com/ai-humanizer-api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BernathYoni/stealthified-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
